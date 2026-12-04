@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* starting state*/
+        
+        .box{
+            transition-property: color, background-color,
+            width;color: #000000;
+            transition-duration: 500ms;
+            transition-timing-function: ease-out;
+            transition-delay: 200ms;
+            background-color: #bced91; width: 3em;
+        }
+        /* this is hover state*/
+        .box:hover{
+            color: #EFFFFF;
+            background-color: #4E94E2;
+            width: 3.6em;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>
+
+            this is hover and starting state
+        </p>
+
+    </div>
+
+    
+</body>
+</html>
