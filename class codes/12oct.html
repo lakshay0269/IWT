@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 october</title>
+    <style>
+        .parent p{
+            color:blue;
+        }
+        div p{
+            color:hotpink;
+    }
+        div > p{
+            color:red;
+        }
+        h2 +p{
+            color:orange;
+        }
+        h3 ~ p {
+            color:pink;
+        }
+        ul li ul li{
+            color:blue;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="parent"><p>
+        Child paragraph
+    </p>
+    </div>
+    <div>
+        <p>paragraph</p>
+    </div> 
+    <div> <p>
+        direct child para
+
+    </p>
+<section>
+    <p>ok</p>
+</section></div>
+<h2>
+    Heading
+</h2>
+<p>paragraph immediately after heading</p>
+<p>Another paragraph</p>
+
+<h3>Heading</h3>
+<p>First paragraph</p>
+<p>Second paragraph</p>
+<p> Third Paragraph</p>
+    
+<ul>
+    <li>item 1</li>
+    <li>item 2</li>
+    <li>
+    <ul>
+        <li>subitem 1</li>
+        <li>subitem 2</li>
+    </ul>
+    </li>
+</ul>
+</body>
+</html>
