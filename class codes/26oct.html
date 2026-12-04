@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: pink;
+            padding: 20px;
+            width: 200px;
+            height: 200px;
+            visibility: hidden;
+        }
+        div{
+            width: 150px;
+            border: 1px solid black;
+        }
+        div.a{
+            overflow-wrap: normal;
+        }
+        div.b{
+            overflow-wrap: break-word;
+        }
+        div.c{
+            overflow-wrap: anywhere;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>
+            This is an example of an elementwith the visiblity property set to hidden. The element is hidden,but still takes up space.
+        </p>
+
+    </div>
+    <div class="a">
+        This div contains a very long word:this is a veryyyyyyyyyyyyyyyyyyyyyyyyyyyylong word.
+        will not break and wrap to the next line
+    </div>
+    <div class="b">
+        This div contains a very long word:this is a veryyyyyyyyyyyyyyyyyyyyyyyyyyyylong word.
+        will break and wrap to the next line
+    </div>
+    <div class="c">
+        This div contains a very long word:this is a veryyyyyyyyyyyyyyyyyyyyyyyyyyyylong word.
+        will break and wrap anywherę
+    </div>
+    
+</body>
+</html>     
